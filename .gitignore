@@ -1,0 +1,15 @@
+# R
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# Data (exclude raw/sensitive data)
+data/raw/
+data/processed/
+
+# Shiny
+rsconnect/
+
+# OS
+.DS_Store
